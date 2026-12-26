@@ -1,0 +1,4 @@
+*** Commmerce for WooCommerce Changelog ***
+
+2026-12-15 - version 0.1.0
+* New - Connect screen with environment checks.
