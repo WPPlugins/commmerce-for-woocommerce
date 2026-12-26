@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:          Commmerce for WooCommerce
+ * Plugin Name:          Commmerce Connector for WooCommerce
  * Plugin URI:           https://commmerce.com/
  * Description:          Connect your WooCommerce store to Commmerce: sync products, stock, customers and orders to your Commmerce account.
- * Version:              0.1.0
+ * Version:              0.1.1
  * Requires at least:    6.7
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -26,7 +26,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'COMMMERCE_WC_VERSION', '0.1.0' );
+define( 'COMMMERCE_WC_VERSION', '0.1.1' );
 define( 'COMMMERCE_WC_FILE', __FILE__ );
 define( 'COMMMERCE_WC_DIR', plugin_dir_path( __FILE__ ) );
 

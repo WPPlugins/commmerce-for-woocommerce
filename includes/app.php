@@ -12,7 +12,7 @@ defined( 'ABSPATH' ) || exit;
 define( 'COMMMERCE_WC_APP_KEY', 'commmerce' );
 /* What WooCommerce shows on its approval screen and names our keys after. */
 define( 'COMMMERCE_WC_APP_NAME', 'Commmerce' );
-define( 'COMMMERCE_WC_NAME', 'Commmerce for WooCommerce' );
+define( 'COMMMERCE_WC_NAME', 'Commmerce Connector for WooCommerce' );
 define( 'COMMMERCE_WC_PRODUCT', 'Commmerce' );
 define( 'COMMMERCE_WC_PAGE', 'commmerce' );
 

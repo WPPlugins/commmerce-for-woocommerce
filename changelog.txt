@@ -1,4 +1,7 @@
-*** Commmerce for WooCommerce Changelog ***
+*** Commmerce Connector for WooCommerce Changelog ***
+
+2026-12-26 - version 0.1.1
+* Tweak - The plugin is now called Commmerce Connector for WooCommerce.
 
 2026-12-15 - version 0.1.0
 * New - Connect screen with environment checks.

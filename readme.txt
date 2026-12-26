@@ -1,10 +1,10 @@
-=== Commmerce for WooCommerce ===
+=== Commmerce Connector for WooCommerce ===
 Contributors: commmerceapps
 Tags: woocommerce, inventory sync, order fulfillment, shipping, multichannel
 Requires at least: 6.7
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,7 +12,7 @@ Connect your WooCommerce store to Commmerce: sync products, stock, customers and
 
 == Description ==
 
-Commmerce for WooCommerce connects your store to your Commmerce account.
+Commmerce Connector for WooCommerce connects your store to your Commmerce account.
 
 * Products, variations, categories and stock levels sync to Commmerce POS and your other sales channels.
 * Your orders from the last 12 months, and every new or updated paid order, reach DeliveryHub for picking, packing and shipping.
@@ -71,6 +71,9 @@ Not yet. Stock is synced as one location per store.
 3. Step 2: sign in to Commmerce and choose your store.
 
 == Changelog ==
+
+= 0.1.1 =
+* The plugin is now called Commmerce Connector for WooCommerce. Nothing else changes: connected stores stay connected.
 
 = 0.1.0 =
 * Connect, link to a Commmerce account, import and ongoing sync in both directions, and a status panel.
